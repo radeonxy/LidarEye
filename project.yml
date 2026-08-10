@@ -1,0 +1,21 @@
+name: LidarEye
+options:
+  bundleIdPrefix: com.abed
+  deploymentTarget:
+    iOS: "17.0"
+targets:
+  LidarEye:
+    type: application
+    platform: iOS
+    sources: [LidarEye]
+    info:
+      path: LidarEye/Info.plist
+      properties:
+        NSCameraUsageDescription: LidarEye reads the LiDAR depth sensor (exposed through the camera subsystem) to render a live depth view. No camera image is displayed or stored.
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+    settings:
+      base:
+        TARGETED_DEVICE_FAMILY: "1"
+        CODE_SIGN_STYLE: Automatic
+        INFOPLIST_KEY_CFBundleDisplayName: LidarEye
